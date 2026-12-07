@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Comment GIFs settings</title>
+<body style="font-family: system-ui; max-width: 460px; margin: 40px auto; padding: 0 16px">
+  <h2>Comment GIFs settings</h2>
+  <p><label>GIPHY API key<br><input id="giphyKey" type="password" style="width: 100%; padding: 8px"></label></p>
+  <p>Create a free key at <a href="https://developers.giphy.com/dashboard/" target="_blank">developers.giphy.com</a> (choose "API", not "SDK").</p>
+  <p><label>GIF size in comments
+    <select id="size"><option value="small">Small</option><option value="medium">Medium</option><option value="large">Large</option></select></label></p>
+  <p><label>Content rating for search
+    <select id="rating"><option value="g">G</option><option value="pg">PG</option><option value="pg-13">PG-13</option><option value="r">R</option></select></label></p>
+  <p><label><input id="hoverPlay" type="checkbox"> Pause animations in comments until I hover</label></p>
+  <p><button id="save">Save</button> <span id="msg"></span></p>
+  <script src="options.js"></script>
+</body>

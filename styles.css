@@ -1,0 +1,44 @@
+html { --ytg-text: #0f0f0f; }
+html[dark] { --ytg-text: #f1f1f1; }
+.ytg-toggle, .ytg-chip {
+  padding: 4px 12px; cursor: pointer; font-weight: 600; white-space: nowrap;
+  border: 1px solid #888; border-radius: 14px;
+  background: transparent; color: var(--ytg-text);
+}
+.ytg-toggle { margin: 6px 0; align-self: flex-start; width: fit-content; }
+.ytg-chip.ytg-active { background: #3ea6ff; border-color: #3ea6ff; color: #000; }
+.ytg-panel {
+  box-sizing: border-box; max-width: 440px; padding: 8px;
+  border: 1px solid #888; border-radius: 10px;
+  color: var(--ytg-text); font-size: 13px;
+}
+.ytg-panel[hidden], .ytg-panel [hidden] { display: none !important; }
+.ytg-panel input { box-sizing: border-box; width: 100%; padding: 8px; }
+.ytg-row { display: flex; gap: 4px; overflow-x: auto; margin: 4px 0; scrollbar-width: thin; }
+.ytg-status { margin: 6px 0; }
+.ytg-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 90px;
+  gap: 6px; max-height: 240px; overflow-y: auto;
+}
+.ytg-cell { position: relative; background: #8883; }
+.ytg-pick { width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: none; }
+.ytg-pick img { display: block; width: 100%; height: 90px; object-fit: contain; }
+.ytg-corner {
+  position: absolute; top: 2px; right: 2px; width: 22px; height: 22px; padding: 0;
+  border: 0; border-radius: 50%; cursor: pointer; background: #000a; color: #fff;
+}
+.ytg-credit { margin-top: 6px; text-align: right; opacity: 0.7; }
+.ytg-preview { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.ytg-preview img { display: block; height: 80px; }
+.ytg-gifs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.ytg-gifs img { height: 160px; max-width: 100%; object-fit: contain; border-radius: 8px; cursor: zoom-in; }
+.ytg-gifs.ytg-small img { height: 100px; }
+.ytg-gifs.ytg-large img { height: 240px; }
+.ytg-hidden { display: none !important; }
+.ytg-text { flex-basis: 100%; white-space: pre-wrap; }
+.ytg-overlay {
+  position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 12px; background: #000d;
+}
+.ytg-overlay img { max-width: 90vw; max-height: 75vh; min-height: 200px; object-fit: contain; }
+.ytg-overlay .ytg-chip { margin: 0 4px; color: #fff; }

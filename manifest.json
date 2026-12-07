@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Comment GIFs for YouTube",
+  "version": "2.0.1",
+  "description": "Search GIPHY and add GIFs to YouTube comments and replies.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.giphy.com/*"
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
