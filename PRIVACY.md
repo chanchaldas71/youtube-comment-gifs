@@ -9,4 +9,4 @@ Last updated: December 8, 2026
 - The extension reads comments on youtube.com in your browser to find GIF codes. Comment text is not sent anywhere by the extension.
 - Removing the extension deletes its stored data.
 
-Contact: YOUR_EMAIL_HERE
+Contact: contact.abhijitdas.com@gmail.com
